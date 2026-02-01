@@ -1,0 +1,20 @@
+<app-footer></app-footer>
+{{ name() }}
+
+<img [src]="catUrl">
+
+<button (click)="clique()">Clique em mim</button>
+
+<!--
+@if (value) {
+    <h2>Valor é true</h2>
+} @else if (count == 2) {
+    <h2>O número é 2</h2>
+}
+-->
+
+@for (item of lista; track item) {
+    <p>{{ item }}</p>
+} @empty {
+    <p>vazio!!</p>
+}
